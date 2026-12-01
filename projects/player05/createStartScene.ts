@@ -69,7 +69,7 @@ function createBox1(scene: Scene) {
   box.position.z = 1;
 
   var texture = new StandardMaterial("reflective", scene);
-  texture.ambientTexture = new Texture("./assets/nature/crate.png", scene);
+  texture.ambientTexture = new Texture("./assets/textures/crate.png", scene);
   texture.diffuseColor = new Color3(1, 1, 1);
   box.material = texture;
   let box1Aggregate = new PhysicsAggregate(
@@ -89,7 +89,7 @@ function createBox2(scene: Scene) {
   box.position.z = 1;
 
   var texture = new StandardMaterial("reflective", scene);
-  texture.ambientTexture = new Texture("./assets/nature/crate.png", scene);
+  texture.ambientTexture = new Texture("./assets/textures/crate.png", scene);
   texture.diffuseColor = new Color3(1, 1, 1);
   box.material = texture;
   let box2Aggregate = new PhysicsAggregate(

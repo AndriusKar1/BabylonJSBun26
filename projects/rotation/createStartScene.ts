@@ -7,6 +7,7 @@ import {
   MeshBuilder,
   Mesh,
   StandardMaterial,
+  Texture,
   HemisphericLight,
   PointLight,
   SpotLight,
@@ -20,7 +21,10 @@ function createBox(scene: Scene) {
   let box = MeshBuilder.CreateBox("box",{ size: 1 }, scene);
   box.position.y = 3;
   box.position.y = 0.51;
-  // remove
+  const myMaterial = new StandardMaterial("myMaterial", scene);
+    const texture = new Texture("assets/leopard_fur.jpg", scene);
+    myMaterial.diffuseTexture = texture;
+    box.material = myMaterial;
   box.position.x =  Math.random() + 100;
   return box;
 }
@@ -29,6 +33,10 @@ function createBox2(scene: Scene) {
   box.position.y = -3;
   box.position.y = -0.51;
   // remove
+  const myMaterial = new StandardMaterial("myMaterial", scene);
+    const texture = new Texture("assets/leopard_fur.jpg", scene);
+    myMaterial.diffuseTexture = texture;
+    box.material = myMaterial;
   box.position.x =  Math.random() + 100;
   return box;
 }
